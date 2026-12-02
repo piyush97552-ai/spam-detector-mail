@@ -6,6 +6,7 @@ A basic frontend project that demonstrates spam email detection using predefined
 - HTML
 - CSS
 - JavaScript
+![Uploading Screenshot 2026-12-02 202959.png…]()
 
 ## Run locally
 1. Download or clone this repository.
