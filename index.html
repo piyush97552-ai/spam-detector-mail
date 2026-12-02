@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Email Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h2>Spam Email Detection</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="main" id="home">
+        <div class="container">
+            <h1>Spam Email Detector</h1>
+            <p>Check whether an email message is Spam or Not Spam.
+               Enter your email content below to get started.</p>
+            <textarea id="emailText" placeholder="Paste your email message here..."></textarea>
+            <button onclick="checkSpam()">Check Email</button>
+            <div id="result" aria-live="polite"></div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About This Project</h2>
+        <p>Spam Email Detection is a simple project that helps identify unwanted
+           or suspicious email messages. It checks email content for common
+           spam-related words and displays the result.</p>
+        <h3>Technologies Used</h3>
+        <p>HTML | CSS | JavaScript</p>
+    </section>
+
+    <footer>
+        <p>Spam Email Detection Project | 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
